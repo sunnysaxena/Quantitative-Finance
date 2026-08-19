@@ -160,6 +160,7 @@ A curated list of insanely awesome libraries, packages, and resources for Quants
 
 ### Data Sources
 
+- [AxionQuant](https://axionquant.com/) - Financial Data API for the Modern Market. A unified API for market prices, fundamentals, disclosures, macroeconomic, and alternative data. Designed for long-horizon research and quantitative modeling.
 - [yfinance](https://github.com/ranaroussi/yfinance) - Yahoo! Finance market data downloader (+faster Pandas Datareader)
 - [findatapy](https://github.com/cuemacro/findatapy) - Python library to download market data via Bloomberg, Quandl, Yahoo etc.
 - [googlefinance](https://github.com/hongtaocai/googlefinance) - Python module to get real-time stock data from Google Finance API.
